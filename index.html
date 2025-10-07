@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Gaming Website</title>
+</head>
+<body>
+    <!------------------------------ home page --------------------------------------------->
+    <div class="home ">
+        <!-- nav bar -->
+    <nav class="nav pe-2 w-100 position-fixed text-white align-items-center justify-content-between">
+        <img class="logo" src="./logo.png" alt="logo">
+        <input type="checkbox" id="click" hidden>
+        <nav class="d-flex">
+            <img src="./bullet.png" width="75px" height="35px" class="position-absolute" alt="">
+        <p onclick="Home()">Home</p>
+        <p onclick="About()">About</p>
+        <p onclick="Categories()">Categories</p>
+        <p onclick="Contact()">Contact</p>
+        <button class="btn-large pt-1 pe-5 pb-1 ps-5 bg-transparent text-white rounded border-white">logo</button>
+        </nav>
+        <label class="label" for="click"><i class="fa-solid fa-bars"></i></label>
+    </nav>
+    <!-- nav bar ends -->
+    <div style="width:60%;height: 30%;" class=" textcontent position-absolute text-white">
+        <h1 style="font-size:4rem;">Devil Death Games</h1>
+        <p>Experience thrilling challenges and exciting adventures in every level. Our games offer immersive gameplay and endless fun for all ages. play at your own addiction risk</p>
+        <div>
+            <h1>RATINGS</h1>
+            <img width=210px height=43px src="./rating.png" alt="rating">
+        </div>
+    </div>
+    <!-- ------------------------------ game slides  ---------------------------------------------- -->
+   <div class="d-flex position-absolute bottom-0 mb-1 end-0 align-items-center justify-content-center">
+   <label for="slide"><i class="fa-solid fa-angle-left text-white"></i></label> 
+    <div class=" slide">
+        <input type="radio" name="slide" class="one" id="slide" hidden>
+        <input type="radio" name="slide" class="two" id="slide1" hidden>
+        <img class="slide1" src="./league of legends (1).png" alt="game">
+        <img class="slide2" src="./valorant.png" alt="">
+        <img class="slide3" width="197px" height="260px" src="./Alpha.jpg" alt="">
+        <img class="slide4" width="197px" height="260px" src="./WW2.jpg" alt="">
+    </div>
+   <label for="slide1"><i class="fa-solid fa-angle-right text-white"></i></label> 
+    </div>
+    <!-- ------------------------------ game slides end ---------------------------------------------- -->
+</div>
+<!------------------------------------- About starts --------------------------------------------->
+<div class="about">
+    <div class="dotted justify-content-end">
+        <div></div>
+    <h1 style="height:20px;background-color:rgb(13, 13, 37);z-index: 2;padding-bottom: 10px;" class="text-white d-flex align-items-center">---------</h1>
+    </div>
+<div class="d-flex gap-5 ms-5 flex-column w-30 justify-content-center align-items-center ">
+    <h1 class="text-info">Game About</h1>
+    <h3 class="text-white">If your HD version would be 128 by 128. Except, don't think that doubling the image size of all your
+IF your HD version would be 128 by 128. Except, don't think that doubling the image size of all your</h3>
+</div>
+<img style="z-index: 1;" class="me-5"  src="./split.png" alt="">
+</div>
+<div class="dotted justify-content-start">
+    <h1 style="height:20px;background-color:rgb(13, 13, 37);z-index: 2;padding-bottom: 10px;" class="text-white d-flex align-items-center">---------</h1>
+    <div class="circle"></div>
+</div>
+<!------------------------------------- About ends --------------------------------------------->
+<!------------------------------------- character section --------------------------------------------->
+<div class="character d-flex align-items-center justify-content-center">
+    <h1 class="text-white position-absolute align-self-start">Character Section</h1>
+    <div class="chardiv bg-dark d-flex align-items-center justify-content-center">
+        <div style="height:180px;width:400px;">
+    <img class="position-absolute building" height="516px" width="700px" src="./buildingbg.png" alt="">
+   <img class="position-absolute hero" src="./hero.png" alt=""> 
+   </div> 
+   <div class="d-flex flex-column text-white" style="gap:30px;min-height:240px;width: 49%">
+        <h1>The <br><span class="text-info">Hero</span></h1>
+        <p>So if you had a 64 pixel wide by 64 pixel tall image, your HD version would be 128 by 128. Except, don't think that doubling the image size of all your So if you had a 64 pixel wide by 64 pixel tall image</p>
+    </div>
+    <!----------------------------character slide--------------------------------------------->
+    <div style="height:170px;width:90%;" class="align-self-end d-flex">
+        <i onclick="slide()" class="fa-solid fa-angle-left align-self-center fs-2 text-white" style="cursor:pointer;"></i>
+        <div class="d-flex overflow-hidden w-100">
+        <img class="imgslide" src="./Hero1.jpg" alt="">
+        <img class="imgslide" src="./Hero2.jpg" alt="">
+        <img class="imgslide" src="./Hero3.jpg" alt="">
+        <img class="imgslide" src="./Hero1.jpg" alt="">
+        <img class="imgslide" src="./Hero2.jpg" alt="">
+        <img class="imgslide" src="./Hero3.jpg" alt="">
+        </div>
+        <i onclick="slideBack()" class="fa-solid fa-angle-right align-self-center fs-2 text-white" style="cursor:pointer;"></i>
+    </div>
+    </div>
+</div>
+<!-- ---------------------------------- top character ------------------------------------------------------------------------------------------------- -->
+<div class="topchar position-relative d-flex flex-column align-items-center">
+    <img src="./Gunbg.png"  class="position-absolute" alt="">
+    <img src="./Gunbg.png" class="position-absolute " alt="">
+    <h1 class="text-info text-top">Top 3 characters</h1>
+    <div class="d-flex justify-content-center align-items-center" style="gap:15px;height:600px;">
+        <input class="Hero1" name="Hero" id="char1" type="radio" hidden>
+        <input class="Hero2" name="Hero" id="char2" type="radio" hidden>
+        <div class="char1">
+            <img src="./characterRed.png" alt="">
+            <h1>Volcano</h1>
+            <button>KNOW MORE</button>
+        </div>
+         <label class="label1" for="char1"><i class="fa-solid fa-chevron-left"></i></label>
+        <div class="char2">
+            <img src="./charecterBlue.png" alt="">
+            <h1>Frost</h1>
+            <button>KNOW MORE</button>
+        </div>
+        <label class="label2" for="char2"><i class="fa-solid fa-chevron-right"></i></label>
+        <div class="char3">
+            <img src="./characterViolet.png" alt="">
+            <h1>Raindrop</h1>
+            <button>KNOW MORE</button>
+        </div>
+    </div>
+</div>
+<!-------------------------god of war section----------------------------------------->
+<div class="GOW container-fluid p-0 m-0 row justify-content-center align-items-center">
+    <div class="Gcard col-sm-12 order-2 order-md-1 col-md-6 col-lg-6 d-flex justify-content-center align-items-center">
+        <div class="Gcard1 text-center">
+            <img class="img-fluid position-relative" src="./ima1.png" alt="">
+        </div>
+        <div class="Gcard2 text-center">
+            <img class="img-fluid position-relative" src="./ima2.png" alt="">
+        </div>
+        <div class="Gcard3 text-center">
+            <img class="img-fluid position-relative" src="./ima3.jpg" alt="">
+        </div>
+        <img class="light1" src="./light.png" alt="">
+        <img class="light2" src="./light.png" alt="">
+        <img class="light3" src="./light.png" alt="">
+        <img class="light4" src="./light.png" alt="">
+        <img class="light5" src="./light.png" alt="">
+        <img class="light6" src="./light.png" alt="">
+        <img class="round1" src="./round1.png" alt="Round 1">
+        <img class="round2" src="./round2.png" alt="Round 2">
+        <img class="round3" src="./round3.png" alt="Round 3">
+        <img class="round4" src="./round4.png" alt="Round 4">
+        <img class="round5" src="./round5.png" alt="Round 5">
+        <img class="round6" src="./round6.png" alt="Round 6">
+        <img class="round7" src="./round7.png" alt="Round 7">
+        <img class="round8" src="./round8.png" alt="Round 8">
+    </div>
+    <div class="GOslide col-xl-5 order-1 order-md-2 col-md-6 col-sm-12 d-flex flex-column align-items-center position-relative">
+        <h1 class="text-info">God of War</h1>
+        <i class="fa-solid fa-angle-right fs-2 text-white top-50 position-absolute" style="top: 20px; right: 20px;"></i>
+        <img src="./god.png" alt="">
+        <div></div>
+        <i class="fa-solid fa-angle-left fs-2 text-white top-50 position-absolute" style="top: 20px; left: 20px;"></i>
+        
+    </div>
+</div>
+<!------------------------------------------Review section---------------------------------------------------------->
+<div class="review position-relative">
+<h1 class="text-info position-absolute start-50">Review</h1>
+<div class="review-section d-flex align-items-end position-relative">
+    <div class="position-absolute d-flex justify-content-center align-items-center gap-5">
+        <div class="R1 d-flex">
+            <div>
+                <div class="line1"></div>
+                <div class="comments text-white d-flex">
+                    <img width="50px" height="50px" style="margin-top:-12px" src="./reviewprofile.png" alt="">
+                    <div>
+                    <h5>Name</h5>
+                    <p>A short description of someone's life, work, character, etc. information about a person's life, work, interests, etc.</p>
+                <img width="60px" height="20px" src="./rating.png" alt="">
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="R2">
+            <div>
+                <div class="line2"></div>
+                 <div class="comments text-white d-flex">
+                    <img width="50px" height="50px" style="margin-top:-12px" src="./reviewprofile.png" alt="">
+                    <div>
+                    <h5>Name</h5>
+                    <p>A short description of someone's life, work, character, etc. information about a person's life, work, interests, etc.</p>
+                <img width="60px" height="20px" src="./rating.png" alt="">
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="R3 d-none d-lg-block">
+            <div>
+                <div class="line3"></div>
+                 <div class="comments text-white d-flex">
+                    <img width="50px" height="50px" style="margin-top:-12px" src="./reviewprofile.png" alt="">
+                    <div>
+                    <h5>Name</h5>
+                    <p>A short description of someone's life, work, character, etc. information about a person's life, work, interests, etc.</p>
+                <img width="60px" height="20px" src="./rating.png" alt="">
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="review-section2 review-section"></div>
+</div>
+<footer class=" row text-white m-0 container-fluid justify-content-center align-items-center">
+    <div class="col-md-5 col-12">
+        <img width="50px" height="50px" src="./logo.png" alt="">
+        <h1 class="d-inline-block">Game</h1>
+        <p class="w-sm-75">So if you had a 64 pixel wide by 64 pixel tall image, your HD version would be 128 by 128 Except, don't think that doubling </p>
+    </div>
+    <div class="col-md-2 col-6 d-flex flex-column align-items-start">
+        <h3>useful links</h3>
+        <p>About us</p>
+        <p>Character</p>
+        <p>Top 3 characters</p>
+        <p>Game</p>
+    </div>
+    <div class="col-md-2 col-6">
+        <h3>Social Contact</h3>
+        <p>Facebook</p>
+        <p>Instagram</p>
+        <p>Youtube</p>
+        <p>Twitter</p>
+    </div>
+    <div class="col-md-3 col-12 justify-content-center gap-3 d-flex ">
+        <img src="./instagram.png" alt=""><img src="./youtube.png" alt=""><img src="./facebook.png" alt=""><img src="" alt="">
+    </div>
+</footer>
+<script src="./index.js"></script>
+</body>
+</html>

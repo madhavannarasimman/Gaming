@@ -1,0 +1,767 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+/*************************  First page  ***********************/
+.home{
+    width:100%;
+    min-height:100vh;
+    background-image: url(./background.jpg);
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-size:cover;
+    background-position: center;
+}
+
+/**************************  nav bar  *******************************/
+.logo{
+    width:100px;
+    height:100px;
+}
+nav nav img:first-child{
+    top:50px;
+    left: 28%;
+    transition: left 0.8s linear;
+}
+.nav{
+    z-index: 400;
+    backdrop-filter: blur(10px);
+}
+nav nav{
+    width:70%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+.label{
+    display: none;
+}
+@media only screen and (min-width:300px) and (max-width:760px){
+    input~nav{
+        opacity: 0;
+        background-color: rgba(94, 66, 49, 0.3);
+        flex-direction: column;
+        width:100%;
+        position: absolute;
+        top: 67px;
+    }
+input:checked~nav{
+    opacity:1;
+}
+.label{
+    display: block;
+}
+}
+/**************************  nav ends  *******************************/
+
+/************************ div containing text  ***************************************/
+.textcontent{ 
+    top:297px;
+    z-index: 2;
+}
+/************************* slides  ************************************/
+/**************************  div containing slides slide  *******************************/
+.slide{
+    overflow: hidden;
+    display:flex;
+    /* position: relative; */
+    width:400px;
+    /* gap:50px; */
+    justify-content: center;
+    align-items: center;
+
+}
+/**************************  first card  *******************************/
+.slide1{
+    position: relative;
+    left: 190px;
+}
+/**************************  card-2,3&4  *******************************/
+.slide2, .slide3, .slide4{
+    transform: scale(0.8);
+    position: relative;
+    left:190px;
+}
+/**************************  input radio button  *******************************/
+.slide>input{
+position: absolute;
+}
+/**************************  slide animation if first radio is checked *******************************/
+.slide>.one:checked~.slide1{
+    left:-90px;
+    transition: left 1s ease-in-out;
+}
+.slide>.one:checked~.slide2{
+    transform: scale(1);
+    /* position: relative; */
+    left:0px;
+    transition:all 1s ease-in-out;
+}
+.slide>.one:checked~.slide3{
+    transform: scale(0.8);
+    left:0px;
+    transition:all 1s ease-in-out;
+}
+/**************************  slide animation if second radio is checked *******************************/
+.slide>.two:checked~.slide1{
+    left:190px;
+    transition: left 1s ease-in-out;
+}
+.slide>.two:checked~.slide2{
+    transform: scale(0.8);
+    left:190px;
+    transition:all 1s ease-in-out;
+}
+.slide>.two:checked~.slide3{
+    left:190px;
+    transition:all 1s ease-in-out;
+}
+/********************************** About ******************************************************/
+.about{
+    width:100%;
+    min-height:100vh;
+    background-image:url(./abtback.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    /* position: relative; */
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+.dotted{
+    width:100%;
+    height:100px;
+    display: flex;
+    align-items: center;
+    background-color:rgb(13, 13, 37);
+}
+.circle{
+    /* left:115px !important; */
+    position: relative;
+    right:20px;
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border:2px solid white;
+}
+.dotted div:first-child{
+    position: relative;
+    left:20px;
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border:2px solid white;
+
+}
+.about h1:first-child{
+    z-index: 1;
+    margin-left: 2rem;
+    font-size: 3rem;
+    align-self: flex-start;
+}
+.about img:nth-child(2){
+    align-self: self-end;
+    height:90%;
+}
+/************************** About text ********************************/
+.w-30{
+    width:45%;
+    z-index: 1;
+}
+.about .me-5{
+    margin-right: 6rem !important;
+    width:350px;
+    height:450px;
+}
+/************************ character section *******************************/
+.character{
+    width:100%;
+    position: relative;
+    min-height:130vh;
+    background-color:rgb(13, 13, 37);
+    overflow: hidden;
+}
+.character>h1{
+    top:20px;
+}
+.building{
+    left: -204px;
+    top:40px;
+    opacity: 0.5;
+}
+.chardiv{
+    width:90%;
+    min-height: 690px;
+    flex-wrap: wrap;
+    opacity:1;
+}
+.chardiv>div:first-child{
+    overflow: hidden;
+}
+.hero{
+    left: 150px;
+    top: 215px;
+    height:320px; 
+    width:20%;
+}
+.chardiv>div:last-child img{
+    width:140px;
+    height:140px;
+}
+.chardiv>div:last-child{
+    justify-content: center;
+    align-items: center;
+    padding:50px;
+    
+}
+.chardiv>div:last-child div{
+    gap: 25px;
+}
+/***********************************top 3 characters****************************************/
+.topchar{
+    width:100%;
+    min-height: 100vh;
+    background-color:rgb(13, 13, 37,0.7);
+    overflow: hidden;
+}
+.topchar img{
+    top:30%;
+    height:50%;
+    width:50%;
+    z-index: 1;
+    opacity: 0.5;
+}
+.topchar>img:nth-child(1){
+    left:-240px;
+}
+.topchar img:nth-child(2){
+    right:-240px;
+    transform: rotateY(180deg);
+}
+.char1,.char2,.char3{
+    width:255px;
+    height:80%;
+    position: relative !important;
+    z-index: 2;
+    left:0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 40px;
+    background:linear-gradient(rgba(33, 136, 177, 0.8),rgba(33, 136, 177, 0.8),rgba(33, 136, 177, 1),rgba(33, 136, 177, 1));
+}
+.topchar h1+div>div img{
+    width:200px;
+    opacity:1;
+    position:relative;
+    top:-85px;
+    
+}
+.topchar button{
+    padding:5px 10px 5px 10px;
+    border-radius: 20px;
+    border:1px solid white;
+    background-color: transparent;
+    color: white;
+    margin-top: 20px;
+}
+.topchar i{
+    display: none;
+    position:relative;
+    z-index: 3;
+}
+/************************GOW***********************************************/
+.GOW{
+    width:100%;
+    min-height:100vh;
+    background-color:rgb(13, 13, 37);
+}
+.Gcard{
+    /* width:530px; */
+    min-height:400px;
+    position: relative;
+    /* background-color:aliceblue; */
+    overflow: hidden;
+}
+.Gcard>div{
+      width:27%;
+      border-radius: 20px;
+    height:40%;
+    background-color: #10B2DF;
+    position: absolute;
+    top:50px;
+}
+.Gcard1{
+    left:10px;
+}
+
+.Gcard3{
+    right:10px
+}
+.Gcard>img{
+    transform-style: preserve-3d;
+    transform: rotateX(-50deg);
+    position: absolute;
+}
+.Gcard>div img{
+    width:90%;
+    top:-40px;
+    border-radius: 20px;
+    border:4px solid #10B2DF;
+    height:140% !important;
+    
+}
+.light1,.light2,.light3,.light4,.light5,.light6{
+    height:56%;
+    width:49%;
+    top:119px;
+}
+.light1{
+    left:-60px;
+    transform: rotateX(150deg) !important;
+}
+.light2{
+    left:20px;
+     transform: rotateX(150deg)!important;
+}   
+.light3{
+    left:100px;
+     transform: rotateX(150deg)!important;
+}
+.light4{
+    left:180px;
+}
+.light5{
+    left:260px;
+}
+.light6{
+    left:340px;
+}
+.round1 {
+    top: 230px;
+    height:19.46%;
+    width:70.57%;
+}
+.round2 {
+    top: 250px;
+    height:16.8%;
+    width:63.2%;
+}
+.round3 {
+    top: 270px;
+    height:14.4%;
+    width:51.9%;
+}
+.round4 {
+    top: 290px;
+    height:11.86%;
+    width:45.1%;
+}
+.round5 {
+    top: 310px;
+    height:10.5%;
+    width:35.3%;
+}
+.round6 {
+    top: 330px;
+    height:7.18%;
+    width:24.9%;
+}
+.round7 {
+    top: 350px;
+    height:5%;
+    width:15%;
+}
+.round8 {
+    top: 370px;
+    height:2.4%;
+    width:8%;
+}
+.GOslide{
+    min-height:400px;
+}
+.GOslide img{
+    width:300px;
+    height:300px;
+    position: relative;
+    top:45px;
+    left:21px;
+    z-index: 1;
+}
+.GOslide img+div{
+    width:50%;
+    height:100px;
+    border-radius: 50%;
+    z-index: 0;
+    box-shadow: inset 10px 10px 20px 3px white;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+/******************************  Review section *******************************/
+.review{
+    width:100%;
+    min-height:100vh;
+    display: flex;
+    padding:10px;
+    background-color:rgb(13, 13, 37);
+}
+.review h1{
+    top:20px;
+}
+.review-section{
+    width:50%;
+    min-height:600px;
+    border:4px solid white;
+    margin:auto;
+    border-right:none;
+    padding-bottom: 42px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:40px;
+}
+.review-section>div{
+    width:200%;
+    min-height: 80%;
+    flex-wrap: wrap;
+}
+.review-section>div>div{
+    width:400px;
+    height: 200px;
+    padding:4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    clip-path: polygon(
+    0% 0%,      /* top-left */
+    100% 0%,    /* top-right */
+    100% 80%,   /* start of cut */
+    90% 100%,   /* bottom diagonal cut */
+    0% 100%     /* bottom-left */
+  );
+    background-color: aliceblue;
+}
+.review-section>div>div:first-child{
+    background:linear-gradient(to right, black,#FFDD55)
+}
+.review-section>div>div:nth-child(2){
+    background: linear-gradient(to right,black,#10B2DF);
+}
+.review-section>div>div:nth-child(3){
+    background: linear-gradient(to right,black,#FF543E);
+}
+.R1>div,.R2>div,.R3>div{
+    width:100%;
+    height:100%;
+    display: flex;
+    padding-left: 10px;
+    clip-path: polygon(
+    0% 0%,      /* top-left */
+    100% 0%,    /* top-right */
+    100% 80%,   /* start of cut */
+    90% 100%,   /* bottom diagonal cut */
+    0% 100%     /* bottom-left */
+  );
+    background-color:rgb(13, 13, 37);
+}
+.line1,.line2,.line3{
+    width:6px;
+    background-color: #FF543E;
+    height:100%;
+}
+.line1{
+    background: linear-gradient(to right,black,black,#FFDD55);
+}
+.line2{
+    background:linear-gradient(to right,black,black,#10B2DF);
+}
+.line3{
+    background: linear-gradient(to right,black,black,#FF543E);
+}
+.comments{
+    width:100%;
+    height:100%;
+    padding:20px;
+    /* background-color: aliceblue; */
+}
+.review-section2{
+    border-left: none;
+    border-right:4px solid white;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius:40px;
+    border-bottom-right-radius: 20px;
+}
+footer{
+    min-height: 300px;
+    width: 100%;
+    background-color: rgb(20, 20, 51);
+}
+footer img{
+    margin-top: -15px;
+}
+footer .w-75{
+    width:60%;
+}
+/******************************* media queries *******************************/
+@media only screen and (min-width:300px) and (max-width:688px){
+    .textcontent{
+        top:175px;
+    }
+    .textcontent p{
+        font-size: 0.6rem !important;
+    }
+    .home h1{
+        font-size: 1.5rem !important;
+    }
+    .slide1{
+        transform: scale(0.8);
+    }
+     .mb-1{
+        top:50px !important;
+    }
+    .slide{
+        flex-direction: column;
+        height:290px;
+        width:95px;
+        gap:20px;
+        margin-right: 2px;
+    }
+    .slide1{
+        transform: scale(1);
+    }
+    .slide1, .slide2, .slide3, .slide4{
+        left:0px !important;
+        height: 150px;
+        width:95px;
+        top:167px;
+    }
+    .mb-1 .fa-solid{
+        transform: rotate(90deg);
+    }
+    .mb-1 .fa-angle-left{
+        position:absolute;
+        top: 90px;
+        left: 40px;
+    }
+    .mb-1 .fa-angle-right{
+        position:absolute;
+        top:380px;
+        right: 40px;
+    }
+    .slide>.one:checked~.slide1{
+        top:-30px;
+        transition:top 1s ease-in-out;
+    }
+    .slide>.one:checked~.slide2, .slide>.one:checked~.slide3{
+        top:22px;
+        transition:top 1s ease-in-out;
+    }
+    .slide>.two:checked~.slide1{
+        top:175px;
+        transition:top 1s ease-in-out;
+    }
+    .textcontent img{
+        width:150px;
+        height:40px;
+    }
+}
+@media only screen and (min-width:400px) and (max-width:688px){
+    .textcontent p{
+        font-size: 1rem !important;
+    }
+}
+@media only screen and (min-width:689px) and (max-width:923px){
+    .textcontent h1,.home h1{
+        font-size: 2rem !important;
+    }
+    .textcontent p{
+        width:70%;
+    }
+}
+/************************** About ********************************/
+@media only screen and (max-width:720px){
+    .about{
+        justify-content: center !important;
+        gap:10px;
+    }
+    .about .me-5{
+        margin-right: 0rem !important;
+        width:309px;
+        height:425px;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:667px){
+    .about h1:first-child{
+        font-size: 2rem;
+        width:90%;
+        text-align: center;
+    }
+    .about .w-30{/*width of about paragraph*/
+        width:90% !important;
+    }
+    .about .me-5{/*image in about section*/
+        width:250px;
+        height:350px;
+    }
+    .ms-5 {
+    margin-left: 1rem !important;
+}
+}
+@media only screen and (min-width:500px) and (max-width:667px){
+    .about .me-5{
+        width:300px;
+        height:400px;
+    }
+} 
+@media only screen and (min-width:721px) and (max-width:923px){
+     .about .me-5{
+        margin-right: 2rem !important;
+        width:309px;
+        height:425px;
+    }
+}
+/************************ character section *******************************/
+@media only screen and (min-width:600px) and (max-width:871px){
+.building{
+    left:0px;
+}
+.hero {
+    left: 330px;
+}
+.chardiv>div:nth-child(2){
+    margin-top:380px;
+}
+}
+@media only screen and (min-width:300px) and (max-width:600px){
+.chardiv>div:nth-child(2){
+    margin-top:370px;
+}
+.building{
+    left: -201px;
+}
+}
+@media only screen and (min-width:499px) and (max-width:600px){
+    .building{
+        left:-74px;
+    }
+    .hero{
+        left: 316px;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:400px){
+    .building {
+        left: -60px;
+        width: 500px;
+        height: 353px;
+        top:100px;
+    }
+    .hero{
+        left: 198px;
+        top: 120px;
+    }
+
+}
+@media only screen and (min-width:300px) and (max-width:871px){
+    .chardiv>div:nth-child(2){
+        width:90% !important;
+    }
+}
+@media only screen and (min-width:872px){
+    .chardiv>div:nth-child(2){
+        position: relative;
+        top: 117px;
+    }
+}
+/**********************************top 3 character****************************************************/
+@media only screen and (min-width:300px) and (max-width:809px){
+    .char2{
+        width:200px;
+        height:70%;
+    }
+    .topchar h1+div>div img{
+        width:150px;
+        top:-60px;
+    }
+    .char3,.char1{
+    width:150px;
+    height:50%;
+    }
+.topchar>img:nth-child(2){
+    right:-55px;
+}
+.topchar>img:first-child{
+    left:-55px; 
+}
+}
+@media only screen and (max-width:553px){
+.topchar i{
+        display: block;
+        z-index: 2;
+        color: rgba(255, 255, 255) !important;
+    }
+    .Hero1:checked~.char1,.Hero1:checked~.char2,.Hero1:checked~.char3{
+        left:-238px;
+        transition: all 1s ease-in-out;
+    }
+    .Hero1:checked~.char3{
+         width:200px;
+        height:70%;
+        transition: all 1s ease-in-out;
+    }
+    .Hero1:checked~.char2{
+        width:150px;
+        height:50%;
+        transition: all 1s ease-in-out;
+    }
+    .Hero1:checked~.label1{
+        position: relative;
+        left:-25px;
+        transition: all 1s ease-in-out;
+    }    
+   
+}
+@media only screen and (max-width:488px){
+    .GOslide img{
+        width:200px;
+        height:200px;
+    }
+    .GOslide img+div{
+        width:40%;
+        height:50px;
+        margin-top: 12px;
+    }
+    .Gcard>div{
+        width:30%;
+        height:36%;
+    }
+    .light1{
+        left:-70px;
+    }
+    .light2{
+        left:10px;
+    }
+    .light3{
+        left:70px;
+    }
+    .light4{
+        left:130px;
+    }
+    .light5{
+        left:190px;
+    }
+    .light6{
+        left:250px;
+    }
+    .GOslide img{
+        left:10px;
+        top:20px;
+    }
+}
+
+
+
+ 
